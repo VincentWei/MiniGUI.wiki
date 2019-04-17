@@ -9,7 +9,7 @@ By using these two engines, you do not need to change the source code of
 MiniGUI core. Instead, you implement the engines outside the MiniGUI core
 by defining some external functions.
 
-In this document, we describe the usage and the description about these
+In this document, we describe the usage and the interfaces about these
 two engines.
 
 * MiniGUI 3.2.2 or later.
