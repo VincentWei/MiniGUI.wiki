@@ -60,8 +60,8 @@ old MiniGUI Wiki system or in PDF files:
 * [Programming Guide of MiniGUI 3.2](http://wiki.minigui.com/twiki/bin/view/Products/MiniGUIProgGuideV32)
 
 On the other hand, the API reference manuals are always consistent with
-the source code and are released with the source code packages.
-Here are the links to the API reference manual of MiniGUI Core and components.
+the source code and are released with the source code packages at the same time.
+Here are the links to the API reference manuals of MiniGUI Core and components.
 
 ### API Reference for MiniGUI Core
 
@@ -81,7 +81,8 @@ Here are the links to the API reference manual of MiniGUI Core and components.
 * [mGNCS 1.2 API Reference](http://www.minigui.com/doc-api-ref-mgncs-1.2.4/html/index.html) - The API reference for mGNCS V1.2.
 * [mGNCS4Touch 1.2 API Reference](http://www.minigui.com/doc-api-ref-mgncs4touch-1.2.2/html/index.html) - The API reference for mGNCS4Touch V1.2.
 
-### Release Notes
+
+### Links to Release Notes
 
 * [MiniGUI Core](https://github.com/VincentWei/minigui/blob/master/RELEASE-NOTES.md)
 * [mGUtils](https://github.com/VincentWei/mgutils/blob/master/RELEASE-NOTES.md)
