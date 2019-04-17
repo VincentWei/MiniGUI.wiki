@@ -37,6 +37,8 @@ We call these documents "MiniGUI Supplementary Documents".
 * [Using Images and Fonts on System without File System](https://github.com/VincentWei/minigui/wiki/Incore-Resource) -
     How to build source for incore images and fonts, and load them for
     your MiniGUI apps.
+* [Using Enhanced LOGFONT and DEVFONT Interfaces](https://github.com/VincentWei/minigui/wiki/Enhanced-Font) -
+    Understand and use enhanced LOGFONT and DEVFONT intefaces of MiniGUI 4.0.
 * [Laying out, Shaping, and Rendering Text in Complex/Mixed Scripts](https://github.com/VincentWei/minigui/wiki/Complex-Scripts) -
     How to layout, shape, and render text in complex or mixed scripts.
 
