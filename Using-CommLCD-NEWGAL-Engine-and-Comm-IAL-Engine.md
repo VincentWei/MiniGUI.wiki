@@ -13,6 +13,6 @@ In this document, we describe the usage and the description about these
 two engines.
 
 * MiniGUI 3.2.2 or later.
-* Sample code: [`commlcd` in `mg-samples'](https://github.com/VincentWei/mg-samples/tree/master/commlcd)
+* Sample code: [`commlcd` in `mg-samples`](https://github.com/VincentWei/mg-samples/tree/master/commlcd)
 
 <TBC>
