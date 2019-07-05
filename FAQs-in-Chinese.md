@@ -108,7 +108,7 @@ https://github.com/VincentWei/mg-demos/tree/master/cbplusui
 
 http://wiki.minigui.com/twiki/bin/view/Products/MiniGUIPGV32Part6Chapter14
 
-### MessageBox怎么改字体和文字大小？（弹框文字都非常小）
+### MessageBox怎么改字体和文字大小？
 
 `MessageBox` 使用的字体是默认控件字体，可通过修改 MiniGUI.cfg 配置文件中的
 `systemfonts` 段设置来修改系统字体的大小。
@@ -116,11 +116,13 @@ http://wiki.minigui.com/twiki/bin/view/Products/MiniGUIPGV32Part6Chapter14
 MiniGUI 核心库提供的消息框是 PC 风格的，建议根据的应用场景自定义消息框，
 可参考 mg-demos 中的相关示例。
 
-### 在mstudio中设置了MENUBUTTON的font（中文），但是下拉框文字是乱码
+### 在 miniStudio 中设置了MENUBUTTON的字体，但是下拉框文字是乱码
 
-一般是字符集设置错误引起，建议字体的字符集为 UTF8。
+一般是字符集设置错误引起，建议字体的字符集为 UTF8；另外要检查 MiniGUI.cfg 文件
+中设定的菜单字体（systemfont.menu）对应的字符集。
 
-miniStudio 主要用于原型设计，不建议在正式项目中使用。
+另外需要说明的是，miniStudio 的设计还有很多不完善的地方；目前我们建议
+主要将 miniStudio 用于原型设计，不建议在正式项目中使用。
 
 ## 显示问题
 
