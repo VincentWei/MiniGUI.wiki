@@ -41,12 +41,16 @@ https://github.com/VincentWei/mg-samples/tree/master/mgncs
   * 日期、时间滚轮选择器
   * 封面流
   * 条目栏
-  * 跟踪栏
+  * 跟踪条
   * 动画开关
 
 有关 mGNCS4Touch 控件的使用示例，请访问：
 
 https://github.com/VincentWei/mgncs4touch/tree/master/samples
+
+更加综合的 mGNCS 及 mGNCS4Touch 组件演示程序，请参阅：
+
+https://github.com/VincentWei/cell-phone-ux-demo
 
 ### 是否支持双击事件
 
@@ -522,4 +526,6 @@ http://wiki.minigui.com/twiki/bin/view/Products/WebHome
 
 欢迎致信 `sales@minigui.com` 购买我们的VIP支持服务，解决您在开发 MiniGUI 应用过程中的
 疑难问题。
+
+[Datasheet for MiniGUI 3.2 (PDF)]: http://www.minigui.com/docs/MINIGUI-DATASHEET-3.2.pdf
 
