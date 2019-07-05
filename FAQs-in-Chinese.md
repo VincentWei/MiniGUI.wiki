@@ -4,7 +4,7 @@
 
 ### 目前支持的控件类型有哪些
 
-MiniGUI 核心库中提供了二十多种内置控件（详情可见[Datasheet for MiniGUI 3.2]）。
+MiniGUI 核心库中提供了二十多种内置控件（详情可见[Datasheet for MiniGUI 3.2 (PDF)]）。
 从 MiniGUI 3.0 版本开始，我们推荐开发者使用 mGNCS 组件中提供的控件，这些控件有：
 
   - Static Control
@@ -52,7 +52,7 @@ https://github.com/VincentWei/mgncs4touch/tree/master/samples
 
 支持。请在窗口过程中处理 `MSG_LBUTTONDBLCLK` 或 `MSG_RBUTTONDBLCLK` 消息。
 前者为鼠标左键的双击事件，后者为鼠标右键的双击事件。通常，用户在触摸屏上的
-快速按击会被处理为 `MSG_LBUTTONDBLCLK` 消息。
+快速连续按击会被处理为 `MSG_LBUTTONDBLCLK` 消息。
 
 ### 是否支持移动事件，指针滑动触发，用于拖动、划屏等操作
 
@@ -85,9 +85,11 @@ MiniGUI 核心库提供的 FillBox 不支持渐变色的填充，需要使用 mG
 
 ### 是否支持动态的图标
 
-可使用 mGNCS 提供的动画控件
+可使用 mGNCS 提供的动画控件，相关示例见 mg-demos 中的 cbplusui：
 
-### 没有滑轮控件，只能通过加减的方式来实现 （左为设想，右为实现）
+https://github.com/VincentWei/mg-demos/tree/master/cbplusui
+
+### 没有滑轮控件，只能通过加减的方式来实现
 
 请使用 mGNCS4Touch 中提供的滚轮控件。
 
@@ -100,7 +102,11 @@ https://github.com/VincentWei/mg-demos/tree/master/cbplusui
 
 ### ListView控件，选中的行数是什么函数？有没有相关控件的获取控件行列信息的文档说明？
 
-标准控件，发送消息：`LVM_GETSELECTEDITEM` 获取当前选择的行。
+若使用 MiniGUI 核心库提供的 ListView 控件，请发送消息`LVM_GETSELECTEDITEM`获取当前选择的行。
+
+有关 ListView 控件的文档，请阅读：
+
+http://wiki.minigui.com/twiki/bin/view/Products/MiniGUIPGV32Part6Chapter14
 
 ### MessageBox怎么改字体和文字大小？（弹框文字都非常小）
 
@@ -155,7 +161,8 @@ miniStudio 主要用于原型设计，不建议在正式项目中使用。
   * ./mg-demos/cbplusui 有界面示例，具体功能需要自己对接
 
 ### 4.3 丰富字库的支持，包括多国语言的配置及裁剪
-  * 支持多种字库及编码 现在多语言支持用的Unicode。MiniGUI 4.0 支持完整Unicode 12.0规范。字体推荐truetype字体, 如果truetype字体太大，MiniGUI自带有转换工具可以转换为点阵字体，但是要注意字体版权问题。
+
+* 支持多种字库及编码 现在多语言支持用的Unicode。MiniGUI 4.0 支持完整Unicode 12.0规范。字体推荐truetype字体, 如果truetype字体太大，MiniGUI自带有转换工具可以转换为点阵字体，但是要注意字体版权问题。
 
 ### 4.4 是否支持文档阅读器，包括常见的PDF、DOC、TXT
   * txt可直接加载，doc, pdf等可以找第三方提供支持，比如红樱枫等
