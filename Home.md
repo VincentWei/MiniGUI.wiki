@@ -46,7 +46,7 @@ We call these documents "MiniGUI Supplementary Documents".
     How to lay out, shape, and render text in complex or mixed scripts on MiniGUI 4.0.
 * [Writing MiniGUI Apps for 64-bit Platforms](64-bit-Platform) -
     Describe the things you need to be aware of when developing MiniGUI apps for 64-bit platforms.
-* [](FAQs - Chinese) -
+* [FAQs in Chinese](FAQs-in-Chinese) -
     FAQs in Chinese.
 
 ## Existing Documents
