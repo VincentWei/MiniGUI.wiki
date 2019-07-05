@@ -41,12 +41,16 @@ https://github.com/VincentWei/mg-samples/tree/master/mgncs
   * 日期、时间滚轮选择器
   * 封面流
   * 条目栏
-  * 跟踪栏
+  * 跟踪条
   * 动画开关
 
 有关 mGNCS4Touch 控件的使用示例，请访问：
 
 https://github.com/VincentWei/mgncs4touch/tree/master/samples
+
+综合演示程序，见 mguxdemo：
+
+https://github.com/VincentWei/cell-phone-ux-demo
 
 ### 是否支持双击事件
 
@@ -111,10 +115,12 @@ http://wiki.minigui.com/twiki/bin/view/Products/MiniGUIPGV32Part6Chapter14
 ### MessageBox怎么改字体和文字大小？
 
 `MessageBox` 使用的字体是默认控件字体，可通过修改 MiniGUI.cfg 配置文件中的
-`systemfonts` 段设置来修改系统字体的大小。
+`systemfont` 段设置来修改系统字体的大小。
 
-MiniGUI 核心库提供的消息框是 PC 风格的，建议根据的应用场景自定义消息框，
-可参考 mg-demos 中的相关示例。
+MiniGUI 核心库提供的消息框是 PC 风格的，建议根据应用场景自定义消息框，
+可参考 mg-demos 中的相关示例：
+
+https://github.com/VincentWei/mg-demos/tree/master/cbplusui
 
 ### 在 miniStudio 中设置了MENUBUTTON的字体，但是下拉框文字是乱码
 
