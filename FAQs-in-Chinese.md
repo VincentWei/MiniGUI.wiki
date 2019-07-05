@@ -209,7 +209,7 @@ MiniGUI 支持多种字库及编码, 多语言支持是通过 UNICODE 来实现�
 
 转换工具，请访问：
 
-  * [字体工具示例](https://github.com/VincentWei/mg-tools/tree/master/font-tools)
+  * [字体工具](https://github.com/VincentWei/mg-tools/tree/master/font-tools)
 
 
 ### 是否支持文档阅读器，包括常见的PDF、DOC、TXT
