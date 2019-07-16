@@ -1,0 +1,1 @@
+_How to support modern input devices and use the extra input messages in your MiniGUI apps._
