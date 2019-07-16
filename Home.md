@@ -34,24 +34,24 @@ We call these documents "MiniGUI Supplementary Documents".
 
 ### 4.0.0 Specific
 
-* [Release Notes for MiniGUI 4.0.0](Release-Notes-4-0-0) -
+* [Release Notes for MiniGUI 4.0.0](Release-Notes-for-MiniGUI-4.0.0) -
     Enhancements and changes of MiniGUI 4.0.0.
-* [Using Enhanced LOGFONT and DEVFONT Interfaces](Enhanced-Font) -
+* [Using Enhanced Fonts Interfaces](Using-Enhanced-Fonts-Interfaces) -
     Understand and use enhanced LOGFONT and DEVFONT intefaces of MiniGUI 4.0.
-* [Laying out, Shaping, and Rendering Text in Complex/Mixed Scripts](Complex-Scripts) -
+* [Laying out, Shaping, and Rendering Text in Complex/Mixed Scripts](Show-Text-in-Complex-or-Mixed-Scripts) -
     How to lay out, shape, and render text in complex or mixed scripts on MiniGUI 4.0.
 
 ### Others
 
-* [Using CommLCD NEWGAL Engine and Comm IAL Engine](Comm-Engines) -
+* [Using CommLCD NEWGAL Engine and Comm IAL Engine](Using-CommLCD-NEWGAL-Engine-and-Comm-IAL-Engine) -
     How to define external stubs to implement your CommLCD engine and Comm
     IAL engine outside MiniGUI Core.
-* [Using Images and Fonts on System without File System](Incore-Resource) -
+* [Using Images and Fonts on System without File System](Using-Images-and-Fonts-on-System-without-File-System) -
     How to build source for incore images and fonts, and load them for
     your MiniGUI apps.
-* [Writing MiniGUI Apps for 64-bit Platforms](64-bit-Platform) -
+* [Writing MiniGUI Apps for 64-bit Platforms](Writing-MiniGUI-Apps-for-64-bit-Platforms) -
     Describe the things you need to be aware of when developing MiniGUI apps for 64-bit platforms.
-* [Using SyncUpdateDC to Reduce Screen Flicker](Sync-Update) -
+* [Using SyncUpdateDC to Reduce Screen Flicker](Using-SyncUpdateDC-to-Reduce-Screen-Flicker) -
     How to use MiniGUI's synchronous update mechanism to reduce screen flicker.
 * [FAQs in Chinese](FAQs-in-Chinese) -
     FAQs in Chinese.
