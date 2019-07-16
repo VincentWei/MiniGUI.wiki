@@ -1,6 +1,6 @@
 ## 4.0.0
 
-MiniGUI 4.0.0 was released at July 15, 2019.
+MiniGUI 4.0.0 was released in July 15, 2019.
 
 ### Overview
 
@@ -450,14 +450,24 @@ We use the slice allocator when laying out the text in complex scripts.
 
 Note that this implementation is derived from LGPL'd glib.
 
+Also note that when you use valgrind with a MiniGUI app, you should export
+the following environment variable to tell the allocator always uses
+`malloc`, or there will be a conflict with valgrind:
+
+    $ export MG_SLICE="always-malloc"
+
 ### Other Enhancements
 
 * A new BITMAP type `BMP_TYPE_REPLACEKEY` was added. When `bmType` of
-a BITMAP object has this bit set, any pixel which is equal to
-`bmColorKey` will be replaced by `bmColorRep`.
+  a BITMAP object has this bit set, any pixel which is equal to
+  `bmColorKey` will be replaced by `bmColorRep`.
+
+* The timer implementation has been tuned for MiniGUI-Standalone and
+  MiniGUI-Threads runtime modes. Now we can get a more accurate `MSG_TIMER`
+  message and the return value of function `GetTickCount`.
 
 * More key scancodes are defined for modern keyboard, and the `NR_KEYS`
-is re-defined to be 250.
+  is re-defined to be 250.
 
 * Support for libPNG 1.6.x.
 
