@@ -1,7 +1,7 @@
 _Release notes for MiniGUI 4.0.x._
 
 Table of Contents
-- [4.0.0](#400)
+- [Version 4.0.0](#version-400)
   * [Overview](#overview)
   * [New APIs conforming Unicode 12.0](#new-apis-conforming-unicode-120)
   * [New APIs for complex or mixed scripts](#new-apis-for-complex-or-mixed-scripts)
@@ -12,7 +12,7 @@ Table of Contents
   * [Backward compatibility issues](#backward-compatibility-issues)
   * [Deprecated features](#deprecated-features)
 
-## 4.0.0
+## Version 4.0.0
 
 MiniGUI 4.0.0 was released in July 15, 2019.
 
