@@ -1,6 +1,7 @@
 _Release notes for MiniGUI 4.0.x._
 
 Table of Contents
+
 - [Version 4.0.0](#version-400)
   * [Overview](#overview)
   * [New APIs conforming Unicode 12.0](#new-apis-conforming-unicode-120)
