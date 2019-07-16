@@ -1,5 +1,3 @@
-# Release Notes of MiniGUI 4.0.0
-
 ## Overview
 
 In this version, we mainly enhanced and tuned the APIs related to text
