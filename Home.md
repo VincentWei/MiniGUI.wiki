@@ -36,14 +36,14 @@ We call these documents "MiniGUI Supplementary Documents".
 
 * [Release Notes for MiniGUI 4.0](Release-Notes-for-MiniGUI-4.0) -
     Enhancements and changes of MiniGUI 4.0.x.
-* [Using Enhanced Font Interfaces](Using-Enhanced-Font-Interfaces) -
-    Understand and use enhanced font intefaces of MiniGUI 4.0.
-* [Showing Text in Complex/Mixed Scripts](Showing-Text-in-Complex-or-Mixed-Scripts) -
-    How to layout, shape, and render text in complex or mixed scripts.
 * [Writing DRI Engine Driver for Your GPU](Writing-DRI-Engine-Driver-for-Your-GPU) -
     Writing a DRI engine driver to exploit the hardware accelerated functions of your GPU.
 * [Supporting and Using Extra Input Messages](Supporting-and-Using-Extra-Input-Messages) -
     Supporting and using extra input messages.
+* [Using Enhanced Font Interfaces](Using-Enhanced-Font-Interfaces) -
+    Understand and use enhanced font intefaces of MiniGUI 4.0.
+* [Showing Text in Complex/Mixed Scripts](Showing-Text-in-Complex-or-Mixed-Scripts) -
+    How to layout, shape, and render text in complex or mixed scripts.
 
 ### Features for Version 3.2 or later
 
