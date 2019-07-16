@@ -20,7 +20,6 @@ Table of Contents
       - [Miscellaneous](#miscellaneous)
   * [Configuration option changes](#configuration-option-changes)
 
-
 ## Version 3.2.2
 
 MiniGUI 3.2.2 was released in April 16, 2019.
