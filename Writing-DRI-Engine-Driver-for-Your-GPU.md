@@ -19,7 +19,7 @@ run MiniGUI apps on a Linux box on which the DRI
 
 The `dri` engine uses `libdrm` developed by Free Desktop project:
 
-https://dri.freedesktop.org/wiki/
+<https://dri.freedesktop.org/wiki/>
 
 Libdrm is a user-space library implements the Direct Rendering Manager.
 MiniGUI mainly uses this library to support the dumb frame buffer
