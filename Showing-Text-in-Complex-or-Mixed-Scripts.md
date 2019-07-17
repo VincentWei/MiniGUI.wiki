@@ -4,10 +4,10 @@ Table of Contents
 
 - [Overview](#overview)
 - [General Process](#general-process)
+  * [Text in Standard Scripts](#text-in-standard-scripts)
   * [Text in Complex Scripts](#text-in-complex-scripts)
-  * [Text in Complex Scripts](#text-in-complex-scripts-1)
 - [Internals](#internals)
-- [Example](#example)
+- [Restrictions](#restrictions)
 
 ## Overview
 
