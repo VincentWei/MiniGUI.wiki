@@ -22,10 +22,8 @@ Bidirectional Algorithm (UAX#9), Unicode Line Breaking Algorithm
 Text Layout (UAX#50), and so on.
 
 On the basis of full support for Unicode, we provides APIs for laying out,
-shaping, and rendering the text in complex or mixed scripts.
-
-This document describe how to use these APIs to lay out, shape, and render
-text in complex or mixed scripts.
+shaping, and rendering the text in complex or mixed scripts. This document
+describes how to use these APIs.
 
 Before we continue, let's clarify a few terms and concepts first.
 
