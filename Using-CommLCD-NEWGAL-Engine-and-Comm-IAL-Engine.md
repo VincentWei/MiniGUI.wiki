@@ -15,7 +15,7 @@ Table of Contents
   * [Comm IAL engine](#comm-ial-engine)
     + [Initializing the engine](#initializing-the-engine)
     + [Waiting for an event](#waiting-for-an-event)
-    + [Getting mouse/touch event](#getting-mouse-touch-event)
+    + [Getting mouse/touch event](#getting-mousetouch-event)
     + [Getting keyboard event](#getting-keyboard-event)
     + [Terminating the engine](#terminating-the-engine)
 - [Restrictions](#restrictions)
