@@ -55,10 +55,10 @@ We call these documents "MiniGUI Supplementary Documents".
 * [Using Images and Fonts on System without File System](Using-Images-and-Fonts-on-System-without-File-System) -
     How to build source for incore images and fonts, and load them for
     your MiniGUI apps.
-* [Writing MiniGUI Apps for 64-bit Platforms](Writing-MiniGUI-Apps-for-64-bit-Platforms) -
-    Describe the things you need to be aware of when developing MiniGUI apps for 64-bit platforms.
 * [Using SyncUpdateDC to Reduce Screen Flicker](Using-SyncUpdateDC-to-Reduce-Screen-Flicker) -
     How to use MiniGUI's synchronous update mechanism to reduce screen flicker.
+* [Writing MiniGUI Apps for 64-bit Platforms](Writing-MiniGUI-Apps-for-64-bit-Platforms) -
+    Describe the things you need to be aware of when developing MiniGUI apps for 64-bit platforms.
 
 ### Others
 
