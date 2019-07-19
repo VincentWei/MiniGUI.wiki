@@ -92,7 +92,9 @@ for your GPU externally.
 
 First, you need to implement the following external stub:
 
-    DriDriverOps* __dri_ex_driver_get (const char* driver_name);
+```C
+DriDriverOps* __dri_ex_driver_get (const char* driver_name);
+```
 
 This function takes an argument `driver_name` and returns NULL or
 a valid pointer of `DriDriverOps` to MiniGUI. The argument `driver_name`
@@ -108,139 +110,141 @@ instead.
 The `DriDriverOps` is a struct type consisted by a set of operators
 (callbacks):
 
+```C
+/**
+ * The struct type defines the operators for a DRI driver.
+ */
+typedef struct _DriDriverOps {
     /**
-     * The struct type defines the operators for a DRI driver.
+     * This operator creates the DriDriver object.
+     *
+     * \note The driver must implement this operator.
      */
-    typedef struct _DriDriverOps {
-        /**
-         * This operator creates the DriDriver object.
-         *
-         * \note The driver must implement this operator.
-         */
-        DriDriver* (*create_driver) (int device_fd);
+    DriDriver* (*create_driver) (int device_fd);
 
-        /**
-         * This operator destroies the DriDriver object.
-         *
-         * \note The driver must implement this operator.
-         */
-        void (*destroy_driver) (DriDriver *driver);
+    /**
+     * This operator destroies the DriDriver object.
+     *
+     * \note The driver must implement this operator.
+     */
+    void (*destroy_driver) (DriDriver *driver);
 
-        /**
-         * This operator flushs the batch buffer of the driver or the hardware cache.
-         *
-         * \note This operator can be NULL.
-         */
-        void (* flush_driver) (DriDriver *driver);
+    /**
+     * This operator flushs the batch buffer of the driver or the hardware cache.
+     *
+     * \note This operator can be NULL.
+     */
+    void (* flush_driver) (DriDriver *driver);
 
-        /**
-         * This operator creates a buffer with the specified pixel format,
-         * width, and height. If succeed, a valid (not zero) buffer identifier
-         * and the picth (row stride in bytes) will be returned.
-         * If failed, it returns 0.
-         *
-         * \note The driver must implement this operator.
-         */
-        uint32_t (* create_buffer) (DriDriver *driver,
-                uint32_t drm_format,
-                unsigned int width, unsigned int height,
-                unsigned int *pitch);
+    /**
+     * This operator creates a buffer with the specified pixel format,
+     * width, and height. If succeed, a valid (not zero) buffer identifier
+     * and the picth (row stride in bytes) will be returned.
+     * If failed, it returns 0.
+     *
+     * \note The driver must implement this operator.
+     */
+    uint32_t (* create_buffer) (DriDriver *driver,
+            uint32_t drm_format,
+            unsigned int width, unsigned int height,
+            unsigned int *pitch);
 
-        BOOL (* fetch_buffer) (DriDriver *driver,
-                uint32_t buffer_id,
-                unsigned int *width, unsigned int *height,
-                unsigned int *pitch);
+    BOOL (* fetch_buffer) (DriDriver *driver,
+            uint32_t buffer_id,
+            unsigned int *width, unsigned int *height,
+            unsigned int *pitch);
 
-        /**
-         * This operator maps the buffer into the current process's virtual memory
-         * space, and returns the virtual address. If failed, it returns NULL.
-         *
-         * \note The driver must implement this operator.
-         */
-        DriSurfaceBuffer* (* map_buffer) (DriDriver *driver,
-                uint32_t buffer_id);
+    /**
+     * This operator maps the buffer into the current process's virtual memory
+     * space, and returns the virtual address. If failed, it returns NULL.
+     *
+     * \note The driver must implement this operator.
+     */
+    DriSurfaceBuffer* (* map_buffer) (DriDriver *driver,
+            uint32_t buffer_id);
 
-        /**
-         * This operator un-maps a buffer.
-         *
-         * \note The driver must implement this operator.
-         */
-        void (* unmap_buffer) (DriDriver *driver, DriSurfaceBuffer* buffer);
+    /**
+     * This operator un-maps a buffer.
+     *
+     * \note The driver must implement this operator.
+     */
+    void (* unmap_buffer) (DriDriver *driver, DriSurfaceBuffer* buffer);
 
-        /**
-         * This operator destroies a buffer.
-         *
-         * \note The driver must implement this operator.
-         */
-        void (* destroy_buffer) (DriDriver *driver, uint32_t buffer_id);
+    /**
+     * This operator destroies a buffer.
+     *
+     * \note The driver must implement this operator.
+     */
+    void (* destroy_buffer) (DriDriver *driver, uint32_t buffer_id);
 
-        /**
-         * This operator clears the specific rectangle area of a buffer
-         * with the specific pixel value. If succeed, it returns 0.
-         *
-         * \note If this operator is set as NULL, the driver does not support
-         * hardware accelerated clear operation.
-         */
-        int (* clear_buffer) (DriDriver *driver,
-                DriSurfaceBuffer* dst_buf, const GAL_Rect* rc, uint32_t pixel_value);
+    /**
+     * This operator clears the specific rectangle area of a buffer
+     * with the specific pixel value. If succeed, it returns 0.
+     *
+     * \note If this operator is set as NULL, the driver does not support
+     * hardware accelerated clear operation.
+     */
+    int (* clear_buffer) (DriDriver *driver,
+            DriSurfaceBuffer* dst_buf, const GAL_Rect* rc, uint32_t pixel_value);
 
-        /**
-         * This operator checks whether a hardware accelerated blit
-         * can be done between the source buffer and the destination buffer.
-         * If succeed, it returns 0.
-         *
-         * \note If this operator is set as NULL, it will be supposed that
-         * the driver does not support any hardware accelerated blit operation.
-         */
-        int (* check_blit) (DriDriver *driver,
-                DriSurfaceBuffer* src_buf, DriSurfaceBuffer* dst_buf);
+    /**
+     * This operator checks whether a hardware accelerated blit
+     * can be done between the source buffer and the destination buffer.
+     * If succeed, it returns 0.
+     *
+     * \note If this operator is set as NULL, it will be supposed that
+     * the driver does not support any hardware accelerated blit operation.
+     */
+    int (* check_blit) (DriDriver *driver,
+            DriSurfaceBuffer* src_buf, DriSurfaceBuffer* dst_buf);
 
-        /**
-         * This operator copies bits from a source buffer to a destination buffer.
-         *
-         * \note If this operator is set as NULL, the driver does not support
-         * hardware accelerated copy blit.
-         */
-        int (* copy_blit) (DriDriver *driver,
-                DriSurfaceBuffer* src_buf, const GAL_Rect* src_rc,
-                DriSurfaceBuffer* dst_buf, const GAL_Rect* dst_rc,
-                enum DriColorLogicOp logic_op);
+    /**
+     * This operator copies bits from a source buffer to a destination buffer.
+     *
+     * \note If this operator is set as NULL, the driver does not support
+     * hardware accelerated copy blit.
+     */
+    int (* copy_blit) (DriDriver *driver,
+            DriSurfaceBuffer* src_buf, const GAL_Rect* src_rc,
+            DriSurfaceBuffer* dst_buf, const GAL_Rect* dst_rc,
+            enum DriColorLogicOp logic_op);
 
-        /**
-         * This operator blits pixles from a source buffer with the source alpha value
-         * specified to a destination buffer.
-         *
-         * \note If this operator is set as NULL, the driver does not support
-         * hardware accelerated blit with alpha.
-         */
-        int (* alpha_blit) (DriDriver *driver,
-                DriSurfaceBuffer* src_buf, const GAL_Rect* src_rc,
-                DriSurfaceBuffer* dst_buf, const GAL_Rect* dst_rc, uint8_t alpha);
+    /**
+     * This operator blits pixles from a source buffer with the source alpha value
+     * specified to a destination buffer.
+     *
+     * \note If this operator is set as NULL, the driver does not support
+     * hardware accelerated blit with alpha.
+     */
+    int (* alpha_blit) (DriDriver *driver,
+            DriSurfaceBuffer* src_buf, const GAL_Rect* src_rc,
+            DriSurfaceBuffer* dst_buf, const GAL_Rect* dst_rc, uint8_t alpha);
 
-        /**
-         * This operator blits pixles from a source buffer to a destination buffer,
-         * but skipping the pixel value specified by \a color_key.
-         *
-         * \note If this operator is set as NULL, the driver does not support
-         * hardware accelerated blit with color key.
-         */
-        int (* key_blit) (DriDriver *driver,
-                DriSurfaceBuffer* src_buf, const GAL_Rect* src_rc,
-                DriSurfaceBuffer* dst_buf, const GAL_Rect* dst_rc, uint32_t color_key);
+    /**
+     * This operator blits pixles from a source buffer to a destination buffer,
+     * but skipping the pixel value specified by \a color_key.
+     *
+     * \note If this operator is set as NULL, the driver does not support
+     * hardware accelerated blit with color key.
+     */
+    int (* key_blit) (DriDriver *driver,
+            DriSurfaceBuffer* src_buf, const GAL_Rect* src_rc,
+            DriSurfaceBuffer* dst_buf, const GAL_Rect* dst_rc, uint32_t color_key);
 
-        /**
-         * This operator blits pixles from a source buffer with the source alpha value
-         * specified to a destination buffer, but skipping the pixel value specified.
-         *
-         * \note If this operator is set as NULL, the driver does not support
-         * hardware accelerated blit with alpha and color key.
-         */
-        int (* alpha_key_blit) (DriDriver *driver,
-                DriSurfaceBuffer* src_buf, const GAL_Rect* src_rc,
-                DriSurfaceBuffer* dst_buf, const GAL_Rect* dst_rc,
-                uint8_t alpha, uint32_t color_key);
+    /**
+     * This operator blits pixles from a source buffer with the source alpha value
+     * specified to a destination buffer, but skipping the pixel value specified.
+     *
+     * \note If this operator is set as NULL, the driver does not support
+     * hardware accelerated blit with alpha and color key.
+     */
+    int (* alpha_key_blit) (DriDriver *driver,
+            DriSurfaceBuffer* src_buf, const GAL_Rect* src_rc,
+            DriSurfaceBuffer* dst_buf, const GAL_Rect* dst_rc,
+            uint8_t alpha, uint32_t color_key);
 
-    } DriDriverOps;
+} DriDriverOps;
+```
 
 If the external stub `__dri_ex_driver_get` returns a valid pointer
 of `DriDriverOps`, MiniGUI will call the operator `create_driver`
@@ -251,12 +255,14 @@ need this pointer as the context of your DRI driver.
 Note that MiniGUI does not defined the detailed structure of
 `DriDriver`, it is up to your implementation:
 
-    /**
-     * The struct type represents the DRI sub driver.
-     * The concrete struct should be defined by the driver.
-     */
-    struct _DriDriver;
-    typedef struct _DriDriver DriDriver;
+```C
+/**
+ * The struct type represents the DRI sub driver.
+ * The concrete struct should be defined by the driver.
+ */
+struct _DriDriver;
+typedef struct _DriDriver DriDriver;
+```
 
 For other operators, please see the comments above.
 
