@@ -260,7 +260,7 @@ typedef BOOL (* TIMERPROC)(HWND, LINT, DWORD)
 
 ## Writing Portable Code
 
-In this section, we give some tips for writing portable code.
+In this section, we give some tips to write portable code.
 
 ### Use correct data types
 
