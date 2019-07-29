@@ -22,11 +22,10 @@ for embedded and/or smart IoT devices._
   * [Others](#others)
   * [Successful Cases](#successful-cases)
 - [HISTORY](#history)
-- [A LITTLE FAQ](#a-little-faq)
 - [COPYING](#copying)
   * [Not Free for Commercial Use](#not-free-for-commercial-use)
   * [Special Statement](#special-statement)
-- [IF YOU HAVE A PROBLEM](#if-you-have-a-problem)
+- [A LITTLE FAQ](#a-little-faq)
 
 
 ## INTRODUCTION
