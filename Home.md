@@ -72,7 +72,7 @@ the contents of the existing documents to understand and learn the basic
 usage, concepts and APIs of MiniGUI. These documents are organized on the
 old MiniGUI Wiki system or in PDF files:
 
-* [MiniGUI Overview](http://wiki.minigui.com/twiki/bin/view/Products/MiniGUIIntroEN)
+* [MiniGUI Overview](MiniGUI-Overview)
 * [Datasheet for MiniGUI 3.2 (PDF)](http://www.minigui.com/docs/MINIGUI-DATASHEET-3.2.pdf)
 * [User Manual for MiniGUI 3.0 (PDF)](http://www.minigui.com/docs/MINIGUI-USER-MANUAL-V3.0-5E.pdf)
 * [Programming Guide of MiniGUI 3.2](http://wiki.minigui.com/twiki/bin/view/Products/MiniGUIProgGuideV32)
