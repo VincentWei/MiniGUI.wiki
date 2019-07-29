@@ -252,6 +252,7 @@ https://github.com/VincentWei/minigui/blob/rel-3-2/RELEASE-NOTES.md
   * Runtime RAM consumption: 1MB
   * Static/shared library: 500KB ~ 900KB
 
+
 ## HIGHLIGHTS OF MINIGUI
 
 ### The Runtime Modes of MiniGUI
@@ -411,6 +412,9 @@ In the development of version 2.0.x, we developed MiniGUI-Processes.
 In the development of version 3.0.x, we introduced Look & Feel Renderer,
 BIDI text support, Non-rectangular window, double-buffer window, and
 other main features.
+
+In the development of version 3.2.x, we introduced the support for
+64-bit architectures.
 
 In the development of version 4.0.x, we introduced the support for
 complex writing systems (scripts), such as Arabic, Thai, and Indic.
