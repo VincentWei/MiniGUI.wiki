@@ -544,7 +544,7 @@ the commercial license of MiniGUI, please write to <sales@minigui.com>.
 
 ## A LITTLE FAQ
 
-Q: Which operating system does MiniGUI support?  
+Q: Which operating systems does MiniGUI support?  
 A: MiniGUI can run on Linux/uClinux, uC/OS-II, eCos, ThreadX, pSOS,
    VxWorks, ThreadX, OSE, and even Win32. Any other real-time OSes can
    be supported theoretically.
