@@ -300,7 +300,7 @@ option:
 
 and implement the sub driver in your MiniGUI apps.
 
-The header file `<minigui/exstubs.h>` defines the operators (a set of
+The header file `<minigui/exstubs.h>` defines the operations (a set of
 callback functions) you need to implement for your GPU externally.
 
 As an example, we implement the sub driver for `i915` graphics chard
