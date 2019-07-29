@@ -22,7 +22,7 @@ for embedded and/or smart IoT devices._
   * [Others](#others)
   * [Successful Cases](#successful-cases)
 - [HISTORY](#history)
-- [COPYING](#copying)
+- [AUTHORS AND COPYING](#authors-and-copying)
   * [Not Free for Commercial Use](#not-free-for-commercial-use)
   * [Special Statement](#special-statement)
 - [A LITTLE FAQ](#a-little-faq)
@@ -480,7 +480,7 @@ A brief history description of the development progress lay below:
 1. Jul., 2019:     FMSoft released MiniGUI version 4.0.0.
 
 
-## COPYING
+## AUTHORS AND COPYING
 
 The original author of MiniGUI is WEI Yongming, and now MiniGUI is
 maintained by FMSoft. For more information, please refer to
