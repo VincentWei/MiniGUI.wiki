@@ -76,7 +76,6 @@ old MiniGUI Wiki system or in PDF files:
 * [Datasheet for MiniGUI 3.2 (PDF)](http://www.minigui.com/docs/MINIGUI-DATASHEET-3.2.pdf)
 * [User Manual for MiniGUI 3.0 (PDF)](http://www.minigui.com/docs/MINIGUI-USER-MANUAL-V3.0-5E.pdf)
 * [Programming Guide of MiniGUI 3.2](http://wiki.minigui.com/twiki/bin/view/Products/MiniGUIProgGuideV32)
-* [Programming Guide of MiniGUI](pg/Contents)
 
 On the other hand, the API reference manuals are always consistent with
 the source code and are released with the source code packages at the same time.
