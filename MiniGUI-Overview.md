@@ -88,7 +88,7 @@ You can download the source code tarballs of MiniGUI Core, MiniGUI
 components, and the dependent libraries from the download zone of
 the site:
 
-http://www.minigui.com
+<http://www.minigui.com>
 
 FMSoft also releases some open source apps for MiniGUI on the site above,
 for examples:
@@ -110,12 +110,15 @@ for examples:
 FMSoft had created the public repositories for MiniGUI core, MiniGUI
 components, and other open source apps on GitHub. You can visit them on:
 
-https://github.com/VincentWei
-https://github.com/FMSoftCN
+<https://github.com/VincentWei>
+
+or,
+
+<https://github.com/FMSoftCN>
 
 We now maintain the documents about MiniGUI on GitHub Wiki:
 
-https://github.com/VincentWei/minigui/wiki
+<https://github.com/VincentWei/minigui/wiki>
 
 
 ## A BRIEF BUILDING INSTRUCTION
@@ -563,7 +566,7 @@ If you have got a commercial license of this program, please use it
 under the terms and conditions of the commercial license.
 
 For more information about the commercial license, please refer to
-<http://www.minigui.com/en/about/licensing-policy/>.
+<http://www.minigui.com/blog/minigui-licensing-policy/>.
 
 ### Special Statement
 
